@@ -13,7 +13,7 @@
         "address": "10880 Malibu Point",
         "city": "Malibu",
         "state": "CA",
-        properties: {
+        listings: {
             id: 1,
             host: 1,
             title: "Beuatiful room"
