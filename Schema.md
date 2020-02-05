@@ -45,10 +45,9 @@
 | bathroom_num     | integer    | not null, indexed                     |
 | property_type    | string     | not null, indexed                     |
 | property_subtype | string     | not null, indexed                     |
-| property_area    | string     | not null, indexed                     |
-| guest_dedicated  | boolean    | not null, indexed                     |
-| self_checking    | boolean    | not null, indexed                     |
-| price_per_night  | float      | not null, indexed                     |
+| property_access  | string     | not null, indexed                     |
+| guest_dedicated  | string     | not null, indexed                     |
+| price            | decimal    | not null, indexed                     |
 | created_at       | datetime   | not null                              |
 | updated_at       | datetime   | not null                              |
 
